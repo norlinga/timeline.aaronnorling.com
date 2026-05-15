@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@source "../build/index.html";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+html, body {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+    Georgia, "Times New Roman", Times, serif;
+  font-feature-settings: "liga", "kern";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* DaisyUI's default timeline lines are too subtle for this palette. */
+.timeline > li > hr {
+  background-color: var(--color-stone-500);
+  width: 3px;
+}
+.timeline > li > .timeline-middle {
+  color: var(--color-stone-700);
+}
